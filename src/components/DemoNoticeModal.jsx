@@ -95,7 +95,8 @@ export default function DemoNoticeModal() {
             <div className="flex items-center gap-2.5 text-[#CCCCCC]">
               <Globe size={15} className="text-[#FF5722] shrink-0" />
               <span>
-                Colombo, Sri Lanka · Full-Stack Web &amp; Mobile Development
+                Colombo, Sri Lanka · Full-Stack Web &amp; Desktop app
+                development
               </span>
             </div>
           </div>
