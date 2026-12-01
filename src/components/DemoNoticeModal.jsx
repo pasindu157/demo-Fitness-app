@@ -1,5 +1,13 @@
-import { useState } from 'react';
-import { X, Code2, Mail, Phone, Globe, Sparkles, ArrowRight } from 'lucide-react';
+import { useState } from "react";
+import {
+  X,
+  Code2,
+  Mail,
+  Phone,
+  Globe,
+  Sparkles,
+  ArrowRight,
+} from "lucide-react";
 
 export default function DemoNoticeModal() {
   const [open, setOpen] = useState(true);
@@ -46,7 +54,11 @@ export default function DemoNoticeModal() {
         </h2>
 
         <p className="text-[#AAAAAA] text-sm leading-relaxed mb-5">
-          This is a <span className="text-white font-medium">frontend-only showcase</span> built to demonstrate a modern fitness &amp; gym web experience. All bookings, plans, and forms run locally in your browser — no backend, database, or real payments are connected.
+          This is a{" "}
+          <span className="text-white font-medium">frontend-only showcase</span>{" "}
+          built to demonstrate a modern fitness &amp; gym web experience. All
+          bookings, plans, and forms run locally in your browser — no backend,
+          database, or real payments are connected.
         </p>
 
         {/* Developer Contact Card */}
@@ -56,8 +68,12 @@ export default function DemoNoticeModal() {
               <Code2 size={17} className="text-[#FF5722]" />
             </div>
             <div>
-              <h3 className="text-white font-semibold text-sm">Want a Real App for Your Gym?</h3>
-              <p className="text-[#888888] text-xs">Custom branding, online bookings, payments &amp; admin dashboard</p>
+              <h3 className="text-white font-semibold text-sm">
+                Want a Real App for Your Gym?
+              </h3>
+              <p className="text-[#888888] text-xs">
+                Custom branding, online bookings, payments &amp; admin dashboard
+              </p>
             </div>
           </div>
 
@@ -67,18 +83,20 @@ export default function DemoNoticeModal() {
               className="flex items-center gap-2.5 text-[#CCCCCC] hover:text-[#FF5722] transition-colors"
             >
               <Mail size={15} className="text-[#FF5722] shrink-0" />
-              <span>developer@ironpeak.lk</span>
+              <span>nexoradigitalway@gmail.com</span>
             </a>
             <a
               href="tel:+94771234567"
               className="flex items-center gap-2.5 text-[#CCCCCC] hover:text-[#FF5722] transition-colors"
             >
               <Phone size={15} className="text-[#FF5722] shrink-0" />
-              <span>+94 77 123 4567 (WhatsApp / Call)</span>
+              <span>+94 76 649 1927 (WhatsApp / Call)</span>
             </a>
             <div className="flex items-center gap-2.5 text-[#CCCCCC]">
               <Globe size={15} className="text-[#FF5722] shrink-0" />
-              <span>Colombo, Sri Lanka · Full-Stack Web &amp; Mobile Development</span>
+              <span>
+                Colombo, Sri Lanka · Full-Stack Web &amp; Mobile Development
+              </span>
             </div>
           </div>
         </div>
