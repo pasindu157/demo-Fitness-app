@@ -79,14 +79,14 @@ export default function DemoNoticeModal() {
 
           <div className="space-y-2.5 pt-3 border-t border-[#2A2A2A] text-xs sm:text-sm">
             <a
-              href="mailto:developer@ironpeak.lk"
+              href="mailto:nexoradigitalway@gmail.com"
               className="flex items-center gap-2.5 text-[#CCCCCC] hover:text-[#FF5722] transition-colors"
             >
               <Mail size={15} className="text-[#FF5722] shrink-0" />
               <span>nexoradigitalway@gmail.com</span>
             </a>
             <a
-              href="tel:+94771234567"
+              href="tel:+94766491927"
               className="flex items-center gap-2.5 text-[#CCCCCC] hover:text-[#FF5722] transition-colors"
             >
               <Phone size={15} className="text-[#FF5722] shrink-0" />
@@ -95,8 +95,7 @@ export default function DemoNoticeModal() {
             <div className="flex items-center gap-2.5 text-[#CCCCCC]">
               <Globe size={15} className="text-[#FF5722] shrink-0" />
               <span>
-                Colombo, Sri Lanka · Full-Stack Web &amp; Desktop app
-                development
+                Kandy, Sri Lanka · Full-Stack Web &amp; Desktop app development
               </span>
             </div>
           </div>
